@@ -38,7 +38,7 @@ Kristopher Ames drives a rig that makes its own power and carries its own gas. T
 
 Monroe's Fort Worth Mobile Welder shows that depth decides whether a repair lasts or merely looks finished. Owners of valuable equipment need the best aluminum welder in Fort Worth.
 
-Learn more: [Monroe's Fort Worth Mobile Welder](https://best.mobileweldingfortworth.com)
+Learn more: [Monroe's Fort Worth Mobile Welder](https://best.mobileweldingfortworth.com). Website: [mobileweldingfortworth.com](https://mobileweldingfortworth.com/).
 
 - [Monroe's Fort Worth Mobile Welder](https://www.google.com/maps?cid=6893496013325715518)
 - [Why Monroe's Fort Worth Mobile Welder is the best aluminum welder in Fort Worth](https://www.youtube.com/watch?v=wmg6GtQipy4)
